@@ -1,0 +1,21 @@
+{
+  "departement": "63",
+  "nom": "Puy-de-Dôme",
+  "arrondissements": [
+    "Clermont-Ferrand",
+    "Ambert",
+    "Issoire",
+    "Riom",
+    "Thiers"
+  ],
+  "nom_expediteur": "Veille carburants Puy-de-Dôme",
+  "signature": "Service d'essai",
+  "envoi": {
+    "serveur": "smtp.messagerie.invalid",
+    "port": 465,
+    "identifiant": "veille@messagerie.invalid",
+    "nom_affiche": "Veille carburants Puy-de-Dôme",
+    "repondre_a": "contact@messagerie.invalid",
+    "secret_motdepasse": "SMTP_MOTDEPASSE_SERVICE"
+  }
+}

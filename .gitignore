@@ -1,0 +1,10 @@
+__pycache__/
+# Reglages, mots de passe et destinataires de chaque installation
+*.env
+envoyer.cmd
+# Departements prepares par chaque installation
+/carburants/departements/*
+/securite-civile/departements/*
+!/*/departements/.gitkeep
+# Apercus et essais
+courriel-essai.*

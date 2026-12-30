@@ -1,0 +1,34 @@
+{
+  "departement": "73",
+  "nom": "Savoie",
+  "en_test": true,
+  "temperatures": [
+    {"nom": "Chambéry", "altitude": "270 m", "latitude": 45.5665, "longitude": 5.9207},
+    {"nom": "Albertville", "altitude": "340 m", "latitude": 45.6756, "longitude": 6.3926},
+    {"nom": "Bourg-Saint-Maurice", "altitude": "820 m", "latitude": 45.6186, "longitude": 6.7696}
+  ],
+  "troncons_vigicrues": ["RS130", "AN40", "AN41", "AN13", "AN14", "AN15", "AN11"],
+  "uv": ["Chambéry", "Bourg-Saint-Maurice"],
+  "stations_hauteurs": {
+    "RS130": [["V125501001", "Allèves [La Charniaz]"], ["V121401001", "Dingy-St-Clair"]],
+    "AN40": [["W107403102", "St-Rémy-de-Maurienne [DREAL]"], ["W106000102", "Hermillon [Pontamafrey] [DREAL]"]],
+    "AN41": [["W102000102", "Villarodin-Bourget [Pont de St-Gobain] [DREAL]"], ["W100000102", "Bessans [DREAL]"]],
+    "AN13": [["W004000201", "Bourg-St-Maurice"], ["W002000102", "Séez [Malgovert] [DREAL]"]],
+    "AN14": [["W050000401", "Grignon"]],
+    "AN15": [["W043000101", "Pallud [Pont de Venthon]"], ["W041401002", "Ugine [Pont de Fer]"]],
+    "AN11": [["W110501002", "La Rochette"], ["W110001002", "Chamousset [Pont Royal] [DREAL]"]]
+  },
+  "balises_teleray": [{"id": 1381, "nom": "Chambery", "bruit_de_fond": 64}],
+  "air": {"commune": {"code": "73065", "nom": "Chambéry"}, "zones_episodes": ["2010", "2012", "2014"]},
+  "routes_departementales": {"libelle": "Savoie-Route", "adresse": "https://www.savoie-route.fr/"},
+  "massifs": [{"id": 9, "nom": "Maurienne"}, {"id": 10, "nom": "Vanoise"}, {"id": 4, "nom": "Bauges"}],
+  "phenomenes_supplementaires": ["avalanches"],
+  "envoi": {
+    "serveur": "smtp.messagerie.invalid",
+    "port": 465,
+    "identifiant": "veille@messagerie.invalid",
+    "nom_affiche": "Veille sécurité civile 73",
+    "repondre_a": "contact@messagerie.invalid",
+    "secret_motdepasse": "SMTP_MOTDEPASSE_SERVICE"
+  }
+}

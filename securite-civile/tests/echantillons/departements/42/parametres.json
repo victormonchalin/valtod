@@ -1,0 +1,46 @@
+{
+  "departement": "42",
+  "nom": "Loire",
+  "signature": "Service d'essai",
+  "en_test": true,
+  "temperatures": [
+    {"nom": "Saint-Étienne", "altitude": "510 m", "latitude": 45.4402, "longitude": 4.3873},
+    {"nom": "Roanne", "altitude": "280 m", "latitude": 46.0344, "longitude": 4.0727},
+    {"nom": "Saint-Genest-Malifaux", "altitude": "970 m", "latitude": 45.3401, "longitude": 4.4205}
+  ],
+  "troncons_vigicrues": ["LC126", "LC130", "LC105", "RS160", "RS12"],
+  "uv": ["Saint-Étienne", "Saint-Genest-Malifaux"],
+  "stations_hauteurs": {
+    "LC126": [["K061401002", "Andrézieux-Bouthéon [Furan]"], ["K062451002", "St-Marcellin-en-Forez [Le Bled - Pont]"], ["K064311001", "St-Marcellin-en-Forez [Vérines]"], ["K069001001", "Montrond-les-Bains"], ["K067331001", "St-Médard-en-Forez [Moulin Brûlé]"], ["K070451001", "St-Cyr-les-Vignes"], ["K070001020", "Feurs [Amont]"], ["K073322001", "Chalmazel [Chevelières]"], ["K074401001", "Débats-Rivière-d'Orpra [Cotes]"], ["K075321001", "Boën"], ["K077322001", "Poncins [Le Bourg]"], ["K076331201", "Poncins [Précivet]"], ["K079001010", "Balbigny"], ["K081302001", "St-Germain-Laval"]],
+    "LC130": [["K091001012", "Villerest [Sortie barrage]"], ["K091001011", "Villerest [Pont de Villerest]"], ["K091001010", "Villerest [Aval]"], ["K098301101", "St-Vincent-de-Boisset [Pont Maréchal]"], ["K108402001", "Bénisson-Dieu"], ["K106301002", "Pouilly-sous-Charlieu"]],
+    "LC105": [["K026001002", "Chadrac [Pont du Monteil]"], ["K034000101", "Vorey [Le Chambon de Vorey]"], ["K055001010", "Bas-en-Basset"], ["K054301201", "Apinac [Les Terrasses]"], ["K056831001", "Marlhes"], ["K058000101", "Unieux [Le Pertuiset]"]],
+    "RS160": [["V311401001", "Rive-de-Gier"], ["V312401001", "Givors"]],
+    "RS12": [["V303002002", "Ternay [DREAL Rhône Alpes]"], ["V331501002", "Chavanay [Aval]"]]
+  },
+  "balises_teleray": [
+    {"id": 1039, "nom": "Saint-Étienne", "bruit_de_fond": 103},
+    {"id": 1625, "nom": "Saint-Étienne stade Geoffroy-Guichard", "bruit_de_fond": 71},
+    {"id": 1317, "nom": "Sorbiers", "bruit_de_fond": 119},
+    {"id": 1319, "nom": "Saint-Paul-en-Jarez", "bruit_de_fond": 105},
+    {"id": 1324, "nom": "Saint-Genest-Malifaux", "bruit_de_fond": 147},
+    {"id": 1322, "nom": "Bourg-Argental", "bruit_de_fond": 142},
+    {"id": 1051, "nom": "Roanne", "bruit_de_fond": 123}
+  ],
+  "air": {
+    "commune": {"code": "42218", "nom": "Saint-Étienne"},
+    "zones_episodes": ["2002", "2004"]
+  },
+  "routes_departementales": {
+    "libelle": "Inforoute 42",
+    "adresse": "https://www.inforoute42.fr/"
+  },
+  "phenomenes_supplementaires": [],
+  "envoi": {
+    "serveur": "smtp.messagerie.invalid",
+    "port": 465,
+    "identifiant": "veille@messagerie.invalid",
+    "nom_affiche": "Veille sécurité civile 42",
+    "repondre_a": "contact@messagerie.invalid",
+    "secret_motdepasse": "SMTP_MOTDEPASSE_SERVICE"
+  }
+}

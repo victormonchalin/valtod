@@ -1,0 +1,90 @@
+bassin;colonne;nom;latitude;longitude
+atlantique;1;Dunkerque;51.0481;2.3667
+atlantique;2;Gravelines;51.0217;2.1453
+atlantique;3;Calais;50.9694;1.8677
+atlantique;4;Boulogne-sur-Mer;50.7274;1.5777
+atlantique;5;Étaples - Le Touquet;50.5383;1.5905
+atlantique;6;Baie de Somme;50.1892;1.6305
+atlantique;7;Cayeux-sur-Mer;50.1800;1.4900
+atlantique;8;Le Tréport;50.0642;1.3692
+atlantique;9;Dieppe;49.9292;1.0845
+atlantique;10;Saint-Valery-en-Caux;49.8733;0.7117
+atlantique;11;Fécamp;49.7667;0.3667
+atlantique;12;Étretat;49.7083;0.2017
+atlantique;13;Le Havre;49.4819;0.1060
+atlantique;14;Honfleur;49.4300;0.2317
+atlantique;15;Deauville;49.3700;0.0717
+atlantique;16;Ouistreham;49.2833;-0.2483
+atlantique;17;Port-en-Bessin;49.3517;-0.7567
+atlantique;18;Cherbourg;49.6514;-1.6355
+atlantique;19;Carteret;49.3767;-1.7867
+atlantique;20;Agon-Coutainville;49.0000;-1.5667
+atlantique;21;Granville;48.8333;-1.6000
+atlantique;22;Mont-Saint-Michel;48.6361;-1.5114
+atlantique;23;Saint-Malo;48.6408;-2.0281
+atlantique;24;Saint-Brieuc;48.5283;-2.7333
+atlantique;25;Paimpol;48.7850;-3.0433
+atlantique;26;Ploumanac’h;48.8300;-3.4917
+atlantique;27;Le Conquet;48.3591;-4.7807
+atlantique;28;Brest;48.3829;-4.4950
+atlantique;29;Bénodet;47.8717;-4.1033
+atlantique;30;Concarneau;47.8735;-3.9072
+atlantique;31;Le Pouldu;47.7717;-3.5283
+atlantique;32;Port-Louis;47.7033;-3.3500
+atlantique;33;Pénestin;47.4931;-2.4444
+atlantique;34;Saint-Nazaire;47.2669;-2.2015
+atlantique;35;Les Sables-d’Olonne;46.4974;-1.7935
+atlantique;36;La Rochelle;46.1585;-1.2207
+atlantique;37;Le Verdon-sur-Mer;45.5685;-1.0616
+atlantique;38;Arcachon;44.6650;-1.1635
+atlantique;39;Boucau-Bayonne;43.5273;-1.5148
+atlantique;40;Biarritz;43.4838;-1.5657
+atlantique;56;Bourgenay;46.4383;-1.6800
+atlantique;64;Flamanville;49.5350;-1.8883
+atlantique;65;Paluel;49.8617;0.6283
+atlantique;75;Roscoff;48.7184;-3.9657
+atlantique;76;Le Crouesty;47.5427;-2.8952
+atlantique;77;Pornic;47.1083;-2.1150
+atlantique;78;Saint-Martin-de-Ré;46.2117;-1.3650
+atlantique;79;Saint-Jean-de-Luz;43.3952;-1.6816
+atlantique;80;Penly;49.9800;1.2050
+atlantique;81;Saint-Vaast-la-Hougue;49.5833;-1.2667
+atlantique;82;Douarnenez;48.1000;-4.3333
+atlantique;83;Audierne;48.0133;-4.5467
+atlantique;84;Saint-Gilles-Croix-de-Vie;46.6933;-1.9500
+atlantique;85;Pointe d’Arçay;46.2933;-1.3000
+atlantique;86;Fouras - île d’Aix;46.0074;-1.1743
+atlantique;87;Morlaix;48.6583;-3.8817
+atlantique;88;Diélette;49.5533;-1.8617
+atlantique;90;Saint-Quay-Portrieux;48.6467;-2.8167
+atlantique;91;Lorient;47.7286;-3.3653
+atlantique;92;Port-Tudy;47.6443;-3.4459
+atlantique;93;L’Herbaudière;47.0249;-2.2989
+atlantique;94;Mimizan;44.2107;-1.2951
+atlantique;95;Le Croisic;47.3017;-2.5183
+atlantique;96;Le Pouliguen;47.2733;-2.4233
+atlantique;97;Cancale;48.6723;-1.8457
+mediterranee;1;Port-Vendres;42.5199;3.1074
+mediterranee;2;Sète;43.3976;3.6991
+mediterranee;3;Saintes-Maries-de-la-Mer;43.4520;4.4286
+mediterranee;4;Marseille;43.2788;5.3538
+mediterranee;5;Toulon;43.1172;5.9131
+mediterranee;6;Nice;43.6955;7.2853
+mediterranee;7;Monaco;43.7288;7.4215
+mediterranee;8;Ajaccio;41.9228;8.7628
+mediterranee;9;Bastia;42.7008;9.4503
+mediterranee;10;Calvi;42.5686;8.7569
+mediterranee;16;Leucate - Le Barcarès;42.8500;3.0500
+mediterranee;17;Port-la-Nouvelle;43.0147;3.0641
+mediterranee;18;Valras-Plage;43.2500;3.2917
+mediterranee;19;Port-Camargue;43.5203;4.1264
+mediterranee;20;Fos-sur-Mer;43.4049;4.8929
+mediterranee;21;Alistro;42.2606;9.5406
+mediterranee;22;Saint-Tropez;43.2733;6.6397
+mediterranee;23;Centuri;42.9658;9.3498
+mediterranee;24;Saint-Florent;42.6819;9.3019
+mediterranee;25;Solenzara;41.8568;9.4038
+mediterranee;26;La Figueirette;43.4835;6.9349
+mediterranee;27;Port-Ferréol;43.3591;6.7176
+mediterranee;28;L’Île-Rousse;42.6396;8.9352
+mediterranee;29;Port-Taverna;42.3417;9.5417

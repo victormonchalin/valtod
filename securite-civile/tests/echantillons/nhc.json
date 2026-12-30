@@ -1,0 +1,58 @@
+{
+ "activeStorms": [
+  {
+   "id": "al062023",
+   "binNumber": "AT1",
+   "name": "Gert",
+   "classification": "TD",
+   "intensity": "25",
+   "pressure": "1008",
+   "latitude": "17.1N",
+   "longitude": "58.4W",
+   "latitudeNumeric": 17.1,
+   "longitudeNumeric": -58.4,
+   "movementDir": 285,
+   "movementSpeed": 9,
+   "lastUpdate": "2023-08-22T03:00:00.000Z",
+   "windWatchesWarnings": null,
+   "stormSurgeWatchWarningGIS": null,
+   "potentialStormSurgeFloodingGIS": null,
+   "peakSurgeKML": null
+  },
+  {
+   "id": "al082023",
+   "binNumber": "AT3",
+   "name": "Franklin",
+   "classification": "TS",
+   "intensity": "45",
+   "pressure": "1002",
+   "latitude": "14.5N",
+   "longitude": "70.2W",
+   "latitudeNumeric": 14.5,
+   "longitudeNumeric": -70.2,
+   "movementDir": 335,
+   "movementSpeed": 5,
+   "lastUpdate": "2023-08-22T03:00:00.000Z",
+   "stormSurgeWatchWarningGIS": null,
+   "potentialStormSurgeFloodingGIS": null,
+   "peakSurgeKML": null
+  },
+  {
+   "id": "al092023",
+   "binNumber": "AT4",
+   "name": "Nine",
+   "classification": "TD",
+   "intensity": "30",
+   "pressure": "1008",
+   "latitude": "25.7N",
+   "longitude": "93.3W",
+   "latitudeNumeric": 25.7,
+   "longitudeNumeric": -93.3,
+   "movementDir": 285,
+   "movementSpeed": 18,
+   "lastUpdate": "2023-08-22T03:00:00.000Z",
+   "stormSurgeWatchWarningGIS": null,
+   "potentialStormSurgeFloodingGIS": null
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "departement": "29",
+  "nom": "Finistère",
+  "en_test": true,
+  "temperatures": [
+    {"nom": "Quimper", "altitude": "5 m", "latitude": 47.9965, "longitude": -4.1019},
+    {"nom": "Brest", "altitude": "50 m", "latitude": 48.3913, "longitude": -4.485},
+    {"nom": "Morlaix", "altitude": "9 m", "latitude": 48.5776, "longitude": -3.8283}
+  ],
+  "troncons_vigicrues": ["BT1", "BT2", "BT3", "BT4"],
+  "uv": ["Quimper", "Brest"],
+  "stations_hauteurs": {
+    "BT1": [["J261401002", "Plourin-lès-Morlaix [Les Trois Chênes]"], ["J261400501", "Plounéour-Ménez [Le Plessis]"]],
+    "BT2": [["J381181001", "Châteauneuf-du-Faou [Pont Pol Ty Glaz]"], ["J382181001", "Gouézec [Pont Coblant]"]],
+    "BT3": [["J442191001", "Bénodet [Port de plaisance [marégraphe]]"], ["J420192001", "Ergué-Gabéric [Kersaviou]"]],
+    "BT4": [["J471201002", "Le Faouët [Le Grand Pont]"], ["J474201001", "Arzano [Ty Nadan [aval pont]]"]]
+  },
+  "balises_teleray": [{"id": 1101, "nom": "Brest", "bruit_de_fond": 100}],
+  "air": {"commune": {"code": "200068120", "nom": "Quimper"}, "zones_episodes": ["29"]},
+  "routes_departementales": {"libelle": "Inforoute 29", "adresse": "https://www.inforoute29.fr/"},
+  "mer": {
+    "points": [
+      {"nom": "Ouessant", "latitude": 48.473, "longitude": -5.057, "port": "Le Conquet"},
+      {"nom": "Penmarc’h", "latitude": 47.797, "longitude": -4.375, "port": "Bénodet"},
+      {"nom": "Roscoff", "latitude": 48.718, "longitude": -3.966, "port": "Roscoff"}
+    ]
+  },
+  "phenomenes_supplementaires": ["vagues_submersion"],
+  "envoi": {
+    "serveur": "smtp.messagerie.invalid",
+    "port": 465,
+    "identifiant": "veille@messagerie.invalid",
+    "nom_affiche": "Veille sécurité civile 29",
+    "repondre_a": "contact@messagerie.invalid",
+    "secret_motdepasse": "SMTP_MOTDEPASSE_SERVICE"
+  }
+}

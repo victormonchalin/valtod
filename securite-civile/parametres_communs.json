@@ -1,0 +1,76 @@
+{
+  "envoi": {
+    "serveur": "smtp.exemple.fr",
+    "port": 587,
+    "identifiant": "veille@exemple.fr",
+    "nom_affiche": "Veille sécurité civile {numero}",
+    "repondre_a": null,
+    "secret_motdepasse": "SMTP_MOTDEPASSE"
+  },
+  "signature": "",
+  "mention": "",
+  "saisons": {
+    "canicule": ["06-01", "09-15"],
+    "grand_froid": ["11-01", "03-31"],
+    "forets": ["06-01", "09-30"],
+    "temperatures_maximales": ["05-01", "09-30"],
+    "uv": ["04-01", "09-30"],
+    "avalanches": ["12-15", "04-30"]
+  },
+  "seuils": {
+    "antennes_communes": 10,
+    "antennes_attention": 30,
+    "evenements_routiers_affiches": 8
+  },
+  "bilan_24h": {
+    "pluie_mm": 50,
+    "rafale_kmh": 120,
+    "neige_fraiche_cm": 10,
+    "donnees_max_h": 3,
+    "source": "Seuils proposés le 21/12/2026 d'après la climatologie 2015-2025 des stations actuelles du Puy-de-Dôme (Météo-France) : environ 8 jours par an au-delà de 50 mm de pluie en 24 h, 4 au-delà de 120 km/h de rafale, 3 au-delà de 10 cm de neige fraîche (30 mm et 90 km/h auraient donné 32 et 51 jours par an). Données de plus de 3 h refusées : le paquet horaire est mis à jour chaque heure."
+  },
+  "seuils_uv": {
+    "attention_a_partir_de": 11,
+    "categories": [[0, "faible"], [3, "modéré"], [6, "élevé"], [8, "très élevé"], [11, "extrême"]],
+    "source": "Catégories de l'Organisation mondiale de la santé (Global Solar UV Index, guide pratique, 2002) : faible 0-2, modéré 3-5, élevé 6-7, très élevé 8-10, extrême 11 et plus. Point d'attention seulement à « extrême » (décision du 21/12/2026). Saison : saisons.uv."
+  },
+  "hauteurs": {
+    "tendance_sur_h": 6,
+    "stable_en_dessous_de_cm": 2,
+    "mesure_max_h": 3,
+    "stations_max": 12,
+    "hauteur_max_m": 30,
+    "source": "Tendance sur 6 h : cahier des charges du 21/12/2026. « Stable » sous 2 cm d'écart en 6 h et mesure de plus de 3 h écartée : choix de construction, faute de seuil officiel publié par Vigicrues ou Hub'Eau ; à revoir à l'usage. Douze stations affichées au plus par cours d'eau, celles où l'eau monte le plus. Hauteur de plus de 30 m écartée : c'est le niveau d'une retenue, exprimé en altitude."
+  },
+  "teleray": {
+    "information_nsv_h": 40,
+    "orange_nsv_h": 114,
+    "mesures_consecutives": 2,
+    "mesure_max_h": 3,
+    "source": "Dose nette = mesure moins bruit de fond, sur les 24 dernières heures. 40 nSv/h : seuil d'alerte interne du réseau Téléray, à partir duquel chaque mesure est examinée par un expert de l'IRSN, devenu ASNR (information, en bleu). 114 nSv/h : rythme qui, maintenu un an, atteindrait la limite de dose de 1 mSv/an fixée pour le public (article R. 1333-11 du code de la santé publique ; 1 000 000 nSv / 8 766 h ≈ 114). Deux mesures consécutives exigées pour écarter une mesure isolée. Mesure de plus de 3 h : balise considérée comme non lue."
+  },
+  "ecogaz": {
+    "source": "Signal Ecogaz (GRTgaz, Teréga), jeu « signal-ecogaz » d'ODRÉ, mis à jour vers 11 h : 1 vert, 2 jaune, 3 orange, 4 rouge ; textes du producteur (data.gouv.fr, « Données du signal Ecogaz »). Point d'attention si le signal du jour ou du lendemain n'est pas vert. Historique : toujours vert du 18/10/2022 au 26/12/2026."
+  },
+  "avalanches": {
+    "attention_a_partir_de": 4,
+    "source": "Échelle européenne de danger d'avalanche, de 1 (faible) à 5 (très fort), dans les bulletins de Météo-France. Point d'attention à partir de 4 (fort) : choix du 29/12/2026, à faire valider par un service de montagne. La couleur officielle reste celle de la vigilance avalanches."
+  },
+  "mer": {
+    "vagues_m": 6,
+    "surcote_cm": 50,
+    "rafale_kmh": 100,
+    "source": "Seuils provisoires du 29/12/2026, faute de seuil national publié, à faire valider par un service du littoral (DDTM, préfecture maritime) : vagues de 6 m (hauteur significative au large, « mer très grosse » de l'échelle de Douglas), surcote de 50 cm, rafales de 100 km/h. Un département peut remplacer ces valeurs dans son propre bloc « mer »."
+  },
+  "canicule": {
+    "source": "Seuils par département et stations de référence : sources/donnees/canicule.csv (seuils des indices biométéorologiques, InVS 2005 puis mises à jour nationales ; liste publiée en 2023). Moyennes sur 3 jours des températures de nuit et de jour ; repères atteints quand les deux le sont ensemble. La vigilance canicule de Météo-France reste la référence."
+  },
+  "seismes": {
+    "catalogue": "renass",
+    "heures": 24,
+    "rayons_km": [[2.0, 20], [3.0, 60], [4.0, 150], [5.0, 300], [6.0, 600]],
+    "attention_a_partir_de": 4.0,
+    "afficher_si_rien": false,
+    "source": "Choix du 29/12/2026, faute de seuil officiel : un séisme est cité si la commune la plus proche est à moins de 20 km pour une magnitude de 2 (à peine ressentie), 60 km pour 3, 150 km pour 4, 300 km pour 5 et 600 km pour 6. Point d'attention à partir de 4 (secousse nettement ressentie, dégâts légers possibles)."
+  }
+}

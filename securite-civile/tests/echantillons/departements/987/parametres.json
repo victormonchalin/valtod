@@ -1,0 +1,34 @@
+{
+  "departement": "987",
+  "nom": "Polynésie française",
+  "en_test": true,
+  "temperatures": [
+    {"nom": "Papeete", "altitude": "", "latitude": -17.5373, "longitude": -149.5667},
+    {"nom": "Bora-Bora", "altitude": "", "latitude": -16.4452, "longitude": -151.752},
+    {"nom": "Rangiroa", "altitude": "", "latitude": -14.9557, "longitude": -147.6595},
+    {"nom": "Tubuai", "altitude": "", "latitude": -23.3707, "longitude": -149.5293}
+  ],
+  "troncons_vigicrues": [],
+  "uv": ["Papeete", "Bora-Bora", "Rangiroa", "Tubuai"],
+  "stations_hauteurs": {},
+  "balises_teleray": [{"id": 1006, "nom": "Papeete-Tahiti", "bruit_de_fond": 62}],
+  "routes_departementales": null,
+  "mer": {
+    "points": [
+      {"nom": "Papeete", "latitude": -17.5373, "longitude": -149.5667},
+      {"nom": "Bora-Bora", "latitude": -16.4452, "longitude": -151.752},
+      {"nom": "Rangiroa", "latitude": -14.9557, "longitude": -147.6595},
+      {"nom": "Tubuai", "latitude": -23.3707, "longitude": -149.5293}
+    ],
+    "vagues_m": 4
+  },
+  "phenomenes_supplementaires": [],
+  "envoi": {
+    "serveur": "smtp.messagerie.invalid",
+    "port": 465,
+    "identifiant": "veille@messagerie.invalid",
+    "nom_affiche": "Veille sécurité civile 987",
+    "repondre_a": "contact@messagerie.invalid",
+    "secret_motdepasse": "SMTP_MOTDEPASSE_SERVICE"
+  }
+}

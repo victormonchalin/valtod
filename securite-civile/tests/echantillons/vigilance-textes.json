@@ -1,0 +1,63 @@
+{
+ "product": {
+  "update_time": "2026-12-16T05:00:07Z",
+  "text_bloc_items": [
+   {
+    "domain_id": "FRA",
+    "bloc_id": "BULLETIN_NATIONAL",
+    "bloc_items": []
+   },
+   {
+    "domain_id": "63",
+    "domain_name": "Puy-de-Dôme",
+    "bloc_title": "Bulletin de suivi départemental de la Vigilance : Puy-de-Dôme (63)",
+    "bloc_id": "BULLETIN_DEPARTEMENTAL",
+    "bloc_items": [
+     {
+      "id": "DEP_SITUATION",
+      "type_name": "Situation météorologique",
+      "type_group": "SITUATION",
+      "text_items": [
+       {
+        "type_code": "SITUATION",
+        "hazard_code": null,
+        "hazard_name": "tous aléas",
+        "term_items": [
+         {
+          "term_names": "J",
+          "start_time": "2026-12-16T05:00:00Z",
+          "end_time": "2026-12-16T23:00:00Z",
+          "risk_name": "Orange",
+          "risk_code": "3",
+          "risk_color": "#f7a401",
+          "risk_level": 2,
+          "subdivision_text": [
+           {
+            "underline_text": "",
+            "bold_text": "Faits nouveaux :",
+            "text": [
+             "Passage en vigilance orange."
+            ]
+           },
+           {
+            "underline_text": "",
+            "bold_text": "Situation générale :",
+            "text": [
+             "Une perturbation neigeuse traverse le Massif central.",
+             "",
+             "Il tombe 10 à 20 cm de neige au-dessus de 600 m, davantage sur les monts Dore. ",
+             "",
+             "Les cumuls se poursuivent en soirée avant une accalmie."
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

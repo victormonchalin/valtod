@@ -1,0 +1,41 @@
+{
+  "departement": "63",
+  "nom": "Puy-de-Dôme",
+  "signature": "Service d'essai",
+  "temperatures": [
+    {"nom": "Clermont-Ferrand", "altitude": "350 m", "latitude": 45.7797, "longitude": 3.0865},
+    {"nom": "Ambert", "altitude": "550 m", "latitude": 45.5491, "longitude": 3.7432},
+    {"nom": "Besse-et-Saint-Anastaise", "altitude": "1 000 m", "latitude": 45.5124, "longitude": 2.9338}
+  ],
+  "troncons_vigicrues": ["AL2", "AL3", "AL5", "AL6", "AL10", "AL12", "AL13", "AL14", "AL15"],
+  "uv": ["Clermont-Ferrand", "Besse-et-Saint-Anastaise"],
+  "stations_hauteurs": {
+    "AL2": [["K253401001", "Bousselorgues"], ["K252301001", "Joursac"], ["K251401001", "Pont du Vernet"], ["K251402001", "Allanche"], ["K253401201", "Massiac [Pont RN 122]"], ["K256000101", "Blesle [La Bessière]"], ["K259301301", "Lempdes-sur-Allagnon [Passerelle]"]],
+    "AL3": [["K279081001", "Limons"], ["K278301001", "Côte-Rouge"], ["K264401001", "Manglieu"], ["K270081010", "Pont-du-Château"], ["K263031001", "Parentignat"], ["K262301001", "Madriat"], ["K268081001", "Vic-le-Comte"], ["K269821201", "St-Saturnin [RD28]"], ["K276311001", "Cébazat"], ["K269821001", "Roche-Blanche"], ["K275301002", "Montcel [Amont pont RD 122]"], ["K277312001", "St-Laure"], ["K271401002", "Beauregard-l'Evêque [St-Aventin]"]],
+    "AL5": [["K315301001", "Loriges"], ["K303081001", "St-Yorre"], ["K312000101", "St-Germain-des-Fossés [Passerelle]"], ["K313000301", "Varennes-sur-Allier [Le Moulin Vaque]"], ["K305310001", "Ferrières-sur-Sichon"], ["K308000101", "Cusset"], ["K302000101", "St-Denis-Combarnazat [Moulin Chauffour]"]],
+    "AL6": [["K327301001", "La Prugne"], ["K322201001", "Pontgibaud"], ["K322021001", "La Miouze"], ["K326401002", "Pontaumur"], ["K320601002", "Ceyssat [Pont]"]],
+    "AL10": [["K224082001", "Prades [Pont amont Seuges]"], ["K243081001", "Auzon [Pont d'Auzon]"], ["K230081001", "Langeac"], ["K233081001", "Vieille-Brioude"], ["K225401001", "Saugues"], ["K238311001", "Domeyrat"], ["K231621001", "Aubazat"], ["K228311002", "Chanteuges [Bourg]"], ["K223402001", "Saugues [Freycenet]"], ["K222303002", "St-Préjet-d'Allier"], ["K236302002", "Salzuit [Pont RD 641]"], ["K233551001", "St-Just-près-Brioude"]],
+    "AL12": [["K282191001", "Dore-l'Eglise"], ["K285191001", "Ambert"], ["K283401001", "St-Bonnet-le-Chastel [Moulin neuf]"]],
+    "AL13": [["K288401001", "Giroux"], ["K287191001", "Giroux"], ["K298191001", "Dorat"], ["K294401001", "Courpière [Le Salet]"], ["K297031001", "Celles-sur-Durolle"], ["K299401001", "Puy-Guillaume"]],
+    "AL14": [["K265401001", "St-Floret"], ["K267401001", "Champeix"], ["K265401101", "Valbeleix"]],
+    "AL15": [["K332201001", "Ebreuil"], ["K330201001", "Châteauneuf-les-Bains"]]
+  },
+  "balises_teleray": [{"id": 1052, "nom": "Clermont-Ferrand", "bruit_de_fond": 111}],
+  "air": {
+    "commune": {"code": "63113", "nom": "Clermont-Ferrand"},
+    "zones_episodes": ["2018"]
+  },
+  "routes_departementales": {
+    "libelle": "Inforoute 63",
+    "adresse": "https://www.puy-de-dome.fr/routes-deplacements/inforoute-63.html"
+  },
+  "phenomenes_supplementaires": [],
+  "envoi": {
+    "serveur": "smtp.messagerie.invalid",
+    "port": 465,
+    "identifiant": "veille@messagerie.invalid",
+    "nom_affiche": "Veille sécurité civile 63",
+    "repondre_a": "contact@messagerie.invalid",
+    "secret_motdepasse": "SMTP_MOTDEPASSE_SERVICE"
+  }
+}

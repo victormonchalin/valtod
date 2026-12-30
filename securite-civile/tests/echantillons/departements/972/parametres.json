@@ -1,0 +1,32 @@
+{
+  "departement": "972",
+  "nom": "Martinique",
+  "en_test": true,
+  "temperatures": [
+    {"nom": "Fort-de-France", "altitude": "2 m", "latitude": 14.6072, "longitude": -61.0695},
+    {"nom": "Sainte-Marie", "altitude": "30 m", "latitude": 14.7814, "longitude": -60.9935},
+    {"nom": "Rivière-Pilote", "altitude": "4 m", "latitude": 14.4867, "longitude": -60.9033}
+  ],
+  "troncons_vigicrues": [],
+  "uv": ["Fort-de-France", "Sainte-Marie", "Rivière-Pilote"],
+  "stations_hauteurs": {},
+  "balises_teleray": [{"id": 1001, "nom": "Fort-De-France-Martinique", "bruit_de_fond": 70}],
+  "air": {"commune": {"code": "97209", "nom": "Fort-de-France"}, "zones_episodes": ["972"]},
+  "routes_departementales": null,
+  "mer": {
+    "points": [
+      {"nom": "Côte caraïbe", "latitude": 14.65, "longitude": -61.25, "rayon_km": 12},
+      {"nom": "Côte atlantique", "latitude": 14.75, "longitude": -60.8, "rayon_km": 12}
+    ],
+    "vagues_m": 4
+  },
+  "phenomenes_supplementaires": [],
+  "envoi": {
+    "serveur": "smtp.messagerie.invalid",
+    "port": 465,
+    "identifiant": "veille@messagerie.invalid",
+    "nom_affiche": "Veille sécurité civile 972",
+    "repondre_a": "contact@messagerie.invalid",
+    "secret_motdepasse": "SMTP_MOTDEPASSE_SERVICE"
+  }
+}

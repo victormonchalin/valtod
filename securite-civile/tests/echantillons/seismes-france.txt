@@ -1,0 +1,41 @@
+# EventID | Time | Latitude | Longitude | Depth/km | Author | Catalog | Contributor | ContributorID | MagnitudeType | Magnitude | MagnitudeAuthor | EventLocationName | EventType
+fr2026vjtxib|2026-12-29T13:17:42.318053Z|-21.68490982|-173.821579|10.0|scautoloc2@wvf01|Namazu|EOSTtele|EOSTtele|mb|5.114596705|scmag@wvf01|Event of magnitude 5.1, near North Shore (Monde)|
+fr2026vjtfbt|2026-12-29T09:52:08.599951Z|44.375323|7.448214|3.804688|marc.grunberg|Namazu|RENASS|RENASS|MLv|1.501570883|marc.grunberg|Earthquake of magnitude 1.5, near Nice (Monde)|earthquake
+fr2026vjsquq|2026-12-29T07:11:19.885554Z|46.135432|7.644335|4.445312|marc.grunberg|Namazu|RENASS|RENASS|MLv|1.670059857|marc.grunberg|Earthquake of magnitude 1.7, near Aosta (Monde)|earthquake
+fr2026vjsqnd|2026-12-29T07:08:05.001851Z|13.97729684|-60.74793554|11.40380859|leygnac|Namazu|OVSM|OVSM|MLv|1.267068833|leygnac|Earthquake of magnitude 1.3, near Ducos (Les Antilles)|earthquake
+fr2026vjsqbc|2026-12-29T07:02:50.019181Z|45.517627|7.746481|7.945312|marc.grunberg|Namazu|RENASS|RENASS|MLv|1.027588102|marc.grunberg|Earthquake of magnitude 1.0, near Turin (Monde)|earthquake
+fr2026vjsemg|2026-12-29T04:52:30.376065Z|42.974585|-1.374598|9.398438|marc.grunberg|Namazu|RENASS|RENASS|MLv|0.879055422|marc.grunberg|Earthquake of magnitude 0.9, near Pamplona (France hexagonale)|earthquake
+fr2026vjsavc|2026-12-29T04:11:16.067798Z|15.29671888|-61.10100981|136.6809082|leygnac|Namazu|OVSM|OVSM|MLv|2.821469349|leygnac|Earthquake of magnitude 2.8, near Le Robert (Les Antilles)|earthquake
+fr2026vjsamt|2026-12-29T04:07:44.866363Z|45.804103|7.45311|6.242188|marc.grunberg|Namazu|RENASS|RENASS|MLv|0.3151497985|marc.grunberg|Earthquake of magnitude 0.3, near Aosta (Monde)|earthquake
+fr2026vjsaks|2026-12-29T04:06:46.036923Z|14.81038395|-61.16659948|-0.1058349609|vergne|Namazu|OVSM|OVSM|Md|0.0560162266|vergne|Earthquake of magnitude 0.1, near Fort-de-France (Les Antilles)|earthquake
+fr2026vjrzci|2026-12-29T03:51:51.454048Z|45.805336|7.4457798|12.53899479|sophie.lambotte|Namazu|RENASS|RENASS|MLv|0.2959087381|sophie.lambotte|Earthquake of magnitude 0.3, near Aosta (Monde)|earthquake
+fr2026vjryka|2026-12-29T03:43:56.051011Z|14.8071291|-61.16445855|-0.2930908203|vergne|Namazu|OVSM|OVSM|MLv|0.3252746001|vergne|Earthquake of magnitude 0.3, near Fort-de-France (Les Antilles)|earthquake
+fr2026vjritp|2026-12-29T00:47:49.337028Z|14.80869144|-61.16740234|-0.2210693359|vergne|Namazu|OVSM|OVSM|Md|0.1307256066|vergne|Earthquake of magnitude 0.1, near Fort-de-France (Les Antilles)|earthquake
+fr2026vjrdrl|2026-12-28T23:50:32.907050Z|43.02806854|-0.1986452341|5.761951923|sophie.lambotte|Namazu|RENASS|RENASS|MLv|0.3554883301|sophie.lambotte|Earthquake of magnitude 0.4, near Pau (France hexagonale)|earthquake
+fr2026vjqusm|2026-12-28T22:09:35.803873Z|45.79931641|7.447347641|13.81697559|sophie.lambotte|Namazu|RENASS|RENASS|MLv|0.646210295|sophie.lambotte|Earthquake of magnitude 0.6, near Aosta (Monde)|earthquake
+fr2026vjqoks|2026-12-28T20:58:37.605274Z|45.79801941|7.444622517|13.40135384|sophie.lambotte|Namazu|RENASS|RENASS|MLv|0.5748315263|sophie.lambotte|Earthquake of magnitude 0.6, near Aosta (Monde)|earthquake
+fr2026vjqnjz|2026-12-28T20:47:02.510533Z|14.8093424|-61.16740234|-0.1922607422|vergne|Namazu|OVSM|OVSM|MLv|0.2145360154|vergne|Earthquake of magnitude 0.2, near Fort-de-France (Les Antilles)|earthquake
+fr2026vjqiem|2026-12-28T19:48:21.376756Z|13.02167034|-89.99027252|79.94333649|scautoloc2@wvf01|Namazu|EOSTtele|EOSTtele|mb|5.025397302|scmag@wvf01|Event of magnitude 5.0, near Santa Ana (Monde)|
+fr2026vjqcpk|2026-12-28T18:45:28.051277Z|0.7084873319|127.0864868|10.0|scautoloc2@wvf01|Namazu|EOSTtele|EOSTtele|mb|5.036617473|scmag@wvf01|Event of magnitude 5.0, near Davao (Monde)|
+fr2026vjpxpv|2026-12-28T17:49:18.970922Z|43.04718018|0.7536700964|9.878419876|sophie.lambotte|Namazu|RENASS|RENASS|MLv|0.3376008593|sophie.lambotte|Earthquake of magnitude 0.3, near Tarbes (France hexagonale)|earthquake
+fr2026vjpupk|2026-12-28T17:15:22.498333Z|46.042|7.63|1.322|marc.grunberg|Namazu|RENASS|RENASS|MLv|1.386558621|marc.grunberg|Earthquake of magnitude 1.4, near Aosta (Monde)|earthquake
+fr2026vjptsg|2026-12-28T17:05:17.079791Z|44.48970795|7.128193855|5.22916317|sophie.lambotte|Namazu|RENASS|RENASS|MLv|0.3368983402|sophie.lambotte|Earthquake of magnitude 0.3, near Turin (France hexagonale)|earthquake
+fr2026vjpawq|2026-12-28T13:33:07.868938Z|44.78427124|6.74404192|9.52460289|sophie.lambotte|Namazu|RENASS|RENASS|MLv|0.968205602|sophie.lambotte|Earthquake of magnitude 1.0, near Turin (France hexagonale)|earthquake
+fr2026vjowac|2026-12-28T12:38:09.840000Z|41.429|-0.336|0.0|marc.grunberg|Namazu|RENASS|RENASS|MLv|1.55494343|marc.grunberg|Quarry blast of magnitude 1.6, near Zaragoza (Monde)|quarry blast
+fr2026vjntzs|2026-12-28T07:22:55.868000Z|44.337|7.252|0.0|marc.grunberg|Namazu|RENASS|RENASS|MLv|1.159842692|marc.grunberg|Earthquake of magnitude 1.2, near Menton (France hexagonale)|earthquake
+fr2026vjnltv|2026-12-28T05:49:59.297602Z|15.93296153|-61.54169611|142.401123|ovsg|Namazu|OVSG|OVSG|Md|2.388788821|ovsg|Earthquake of magnitude 2.4, near Petit-Bourg (Les Antilles)|earthquake
+fr2026vjnjep|2026-12-28T05:20:50.983445Z|42.499309|0.905468|10.335938|marc.grunberg|Namazu|RENASS|RENASS|MLv|0.826610511|marc.grunberg|Earthquake of magnitude 0.8, near Pamiers (Monde)|earthquake
+fr2026vjndfi|2026-12-28T04:13:53.146629Z|45.28557968|2.815413475|13.41502857|sophie.lambotte|Namazu|RENASS|RENASS|MLv|1.510684987|sophie.lambotte|Earthquake of magnitude 1.5, near Aurillac (France hexagonale)|earthquake
+fr2026vjndga|2026-12-28T04:13:51.546111Z|45.28882217|2.821932793|9.453779221|sophie.lambotte|Namazu|RENASS|RENASS|MLv|0.7890129147|sophie.lambotte|Earthquake of magnitude 0.8, near Aurillac (France hexagonale)|earthquake
+fr2026vjnbco|2026-12-28T03:49:49.790000Z|45.782|7.156|3.34|marc.grunberg|Namazu|RENASS|RENASS|MLv|1.44251862|marc.grunberg|Earthquake of magnitude 1.4, near Aosta (Monde)|earthquake
+fr2026vjmwzf|2026-12-28T03:03:18.800381Z|14.81220666|-61.16740235|0.05261230469|aandrieu|Namazu|OVSM|OVSM|MLv|0.7782973654|aandrieu|Earthquake of magnitude 0.8, near Fort-de-France (Les Antilles)|earthquake
+fr2026vjmvxm|2026-12-28T02:51:18.446925Z|14.81018866|-61.16586352|-0.1130371094|vergne|Namazu|OVSM|OVSM|Md|-0.05926279873|vergne|Earthquake of magnitude -0.1, near Fort-de-France (Les Antilles)|earthquake
+fr2026vjmvwy|2026-12-28T02:51:03.540094Z|14.80856124|-61.16726853|-0.1634521484|aandrieu|Namazu|OVSM|OVSM|Md|0.2068519358|aandrieu|Earthquake of magnitude 0.2, near Fort-de-France (Les Antilles)|earthquake
+fr2026vjmvov|2026-12-28T02:47:32.868518Z|14.80999337|-61.16713472|-0.1202392578|aandrieu|Namazu|OVSM|OVSM|MLv|0.7436173472|aandrieu|Earthquake of magnitude 0.7, near Fort-de-France (Les Antilles)|earthquake
+fr2026vjmuem|2026-12-28T02:31:48.239182Z|14.80895182|-61.16726853|-0.1922607422|aandrieu|Namazu|OVSM|OVSM|MLv|0.5890316615|aandrieu|Earthquake of magnitude 0.6, near Fort-de-France (Les Antilles)|earthquake
+fr2026vjmtsm|2026-12-28T02:26:36.228089Z|14.81201136|-61.16853974|0.002197265625|aandrieu|Namazu|OVSM|OVSM|MLv|0.59581903|aandrieu|Earthquake of magnitude 0.6, near Fort-de-France (Les Antilles)|earthquake
+fr2026vjmotk|2026-12-28T01:30:41.024877Z|45.97271729|2.963643312|20.24532509|sophie.lambotte|Namazu|RENASS|RENASS|MLv|0.3338685303|sophie.lambotte|Earthquake of magnitude 0.3, near Clermont-Ferrand (France hexagonale)|earthquake
+fr2026vjmgai|2026-12-27T23:52:16.417302Z|14.80778008|-61.16619806|-0.1778564453|aandrieu|Namazu|OVSM|OVSM|MLv|0.7812898942|aandrieu|Earthquake of magnitude 0.8, near Fort-de-France (Les Antilles)|earthquake
+fr2026vjlxce|2026-12-27T22:11:39.038997Z|36.46323395|71.39011383|218.9969177|scautoloc2@wvf01|Namazu|EOSTtele|EOSTtele|mb|5.147639808|scmag@wvf01|Event of magnitude 5.1, near Jalalabad (Monde)|
+fr2026vjlwkv|2026-12-27T22:04:08.657015Z|35.6763649|26.65903664|10.0|scautoloc2@wvf01|Namazu|EOSTtele|EOSTtele|mb|5.023201061|scmag@wvf01|Event of magnitude 5.0, near İzmir (Monde)|
+fr2026vjlvwi|2026-12-27T21:57:52.101258Z|14.80921221|-61.16726853|-0.2642822266|aandrieu|Namazu|OVSM|OVSM|MLv|0.4009217274|aandrieu|Earthquake of magnitude 0.4, near Fort-de-France (Les Antilles)|earthquake
